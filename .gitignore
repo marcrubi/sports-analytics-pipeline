@@ -1,0 +1,24 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.idea/
+.vscode/
+venv/
+env/
+
+.env
+
+data/
+# ...pero mantener la estructura de carpetas
+!data/raw/
+!data/processed/
+!data/predictions/
+!data/**/.gitkeep
+!data/raw/matches_laliga_sample.csv
+!data/processed/rolling_corners_laliga_sample.csv
+
+# --- Logs & OS ---
+*.log
+.DS_Store
+.idea
+repomix*
